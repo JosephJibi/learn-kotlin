@@ -1,3 +1,5 @@
 fun main() {
- println("Hello World")
+    val num: Float = 5F
+    println("Hello World $num")
 }
+
